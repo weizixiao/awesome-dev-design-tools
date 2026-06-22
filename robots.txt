@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://weizixiao.github.io/awesome-dev-design-tools/sitemap.xml
