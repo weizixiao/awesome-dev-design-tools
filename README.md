@@ -47,6 +47,7 @@ Website: [weizixiao.github.io/awesome-dev-design-tools](https://weizixiao.github
 - [Radix UI](https://www.radix-ui.com/) - Unstyled, accessible UI primitives for React.
 - [Storybook](https://storybook.js.org/) - UI component development, documentation, and testing.
 - [Playwright](https://playwright.dev/) - End-to-end testing and browser automation.
+- [Agent QA](https://github.com/vostride/agent-qa) - Natural-language web and mobile regression testing with persistent test memory and MCP and agent-skill integrations.
 - [Vitest](https://vitest.dev/) - Testing framework for the Vite ecosystem.
 
 ## Design and Prototyping
