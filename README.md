@@ -153,6 +153,8 @@ Website: [weizixiao.github.io/awesome-dev-design-tools](https://weizixiao.github
 
 ## Productivity and Collaboration
 
+- [Novastart](https://novastart.com/) - Infinite-canvas workspace for apps, shared canvases, and AI agents.
+
 - [Notion](https://www.notion.so/) - Docs, knowledge base, and project management.
 - [Linear](https://linear.app/) - Issue tracking and project management for product teams.
 - [Jira](https://www.atlassian.com/software/jira) - Software project and issue management.
