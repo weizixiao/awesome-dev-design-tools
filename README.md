@@ -163,6 +163,7 @@ Website: [weizixiao.github.io/awesome-dev-design-tools](https://weizixiao.github
 - [Microsoft 365](https://www.microsoft.com/microsoft-365) - Office, Teams, and enterprise collaboration suite.
 - [1Password](https://1password.com/) - Password and secret management.
 - [Bitwarden](https://bitwarden.com/) - Open-source password manager.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; stored on your computer by default.
 
 ## Learning and References
 
