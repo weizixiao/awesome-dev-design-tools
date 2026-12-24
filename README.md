@@ -112,6 +112,7 @@ Website: [weizixiao.github.io/awesome-dev-design-tools](https://weizixiao.github
 - [3D Icons](https://www.3dicons.com/) - Free 3D icon assets.
 - [Pexels Videos](https://www.pexels.com/videos/) - Free stock video assets.
 - [Mixkit](https://mixkit.co/) - Video, music, sound effects, and templates.
+- [PixelArtHive](https://pixelarthive.com/) - Free browser-based image-to-pixel-art converter and pixel art upscaler with local processing.
 
 ## Color and Typography
 
